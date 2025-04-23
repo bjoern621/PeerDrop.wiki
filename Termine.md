@@ -4,6 +4,8 @@ Dieses Dokument ist dynamisch, das heißt es können jederzeit Änderungen vorge
 
 Termine sind stets am **Mittwoch** um **17 Uhr**:
 
+[[Template für Protokoll|Protokoll-Template]]
+
 | Datum       | Termin                                                                 |
 |-------------|------------------------------------------------------------------------|
 | 23.04.2025  | Vorbereitung Präsentation                                              |
