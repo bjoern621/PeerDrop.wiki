@@ -1,1 +1,3 @@
-Welcome to the PeerDrop wiki!
+PeerDrop ist eine Sharing Plattform mit Fokus auf schneller Verbindungsherstellung über eine P2P-Verbindung. Das umständliche Erstellen von Benutzerkonten ist dabei durch ein simples Token-System vereinfacht.
+
+Durch das Erstellen von Benutzerkonten ist es möglich, die QuickConnect-Funktion der Seite zu benutzen. Dabei kann einfach auf bereits registrierte Geräte unter dem gleichen Konto eine Sitzung ohne Verbindungsbestätigung aufgebaut werden.
