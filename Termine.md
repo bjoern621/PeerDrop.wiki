@@ -4,8 +4,6 @@ Dieses Dokument ist dynamisch, das heißt es können jederzeit Änderungen vorge
 
 Termine sind stets am **Mittwoch** um **17 Uhr**:
 
-[[Template für Protokoll|Protokoll-Template]]
-
 | Datum       | Termin                                                                 |
 |-------------|------------------------------------------------------------------------|
 | 23.04.2025  | Vorbereitung Präsentation                                              |
@@ -23,3 +21,6 @@ Termine sind stets am **Mittwoch** um **17 Uhr**:
 | 25.06.2025  | Weekly (Fortschrittsübersicht, Probleme, ...)                          |
 | 02.07.2025  | Vorbereitung Präsentation                                              |
 | 03.07.2025  | Sprint Review für Sprint 3 mit Kundin                                  |
+
+
+[[Template für Protokoll|Protokoll-Template]]
