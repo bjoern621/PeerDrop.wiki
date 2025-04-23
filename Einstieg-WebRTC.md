@@ -8,7 +8,7 @@ Allgemeiner Verbindungsaufbau: https://webrtc.org/getting-started/peer-connectio
 
 Debugging im Browser: edge://webrtc-internals/ (chrome://webrtc-internals/)
 
-Beispielimplementation in TS und Go: https://github.com/[bjoern621/ScreenEcho](https://github.com/bjoern621/ScreenEcho)
+Beispielimplementation in TS und Go: https://github.com/[bjoern621/ScreenEcho](https://github.com/bjoern621/ScreenEcho
 - Der Konstruktor von `frontend\src\services\RoomService.ts` baut eine Verbindung zum Server auf. Stichworte: "WebSocket" und "Signaling"
   - Das Backend empfängt diesen Call vom Frontend in `backend\rooms\manager.go` `HandleConnect()`.
   - Nach dem `HandleConnect()` sind Client und Server mit einem WebSocket verbunden und Nachrichten können ausgetauscht werden.
