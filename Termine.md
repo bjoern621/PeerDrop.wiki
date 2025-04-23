@@ -1,0 +1,21 @@
+Hier ist eine grobe Planung des Projekts.
+
+Dieses Dokument ist dynamisch, das heißt es können jederzeit Änderungen vorgenommen werden.
+
+Termine sind stets am **Mittwoch** um **17 Uhr**:
+
+23.04.2025 - Vorbereitung Präsentation \
+24.04.2025 - Vorstellung Projekt mit Kundin, danach Sprint Planning für Sprint 1 \
+30.04.2025 - Weekly (Fortschrittsübersicht, Probleme, ...) \
+07.05.2025 - Weekly (Fortschrittsübersicht, Probleme, ...) \
+14.05.2025 - Vorbereitung Präsentation \
+15.05.2025 - Sprint Review für Sprint 1 mit Kundin, danach Sprint Planning für Sprint 2 \
+21.05.2025 - Weekly (Fortschrittsübersicht, Probleme, ...) \
+28.05.2025 - Weekly (Fortschrittsübersicht, Probleme, ...) \
+04.06.2025 - Weekly (Fortschrittsübersicht, Probleme, ...) \
+11.06.2025 - Vorbereitung Präsentation \
+12.06.2025 - Sprint Review für Sprint 2 mit Kundin, danach Sprint Planning für Sprint 3 \
+18.06.2025 - Weekly (Fortschrittsübersicht, Probleme, ...) \
+25.06.2025 - Weekly (Fortschrittsübersicht, Probleme, ...) \
+02.07.2025 - Vorbereitung Präsentation \
+03.07.2025 - Sprint Review für Sprint 3 mit Kundin \
