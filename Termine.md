@@ -2,12 +2,13 @@ Hier ist eine grobe Planung des Projekts.
 
 Dieses Dokument ist dynamisch, das heißt es können jederzeit Änderungen vorgenommen werden.
 
-Termine sind stets am **Mittwoch** um **17 Uhr**:
+Termine sind generell am **Mittwoch** um **17 Uhr**:
 
 | Datum       | Termin                                                                 |
 |-------------|------------------------------------------------------------------------|
 | 23.04.2025  | Vorbereitung Präsentation                                              |
 | 24.04.2025  | Vorstellung Projekt mit Kundin, danach Sprint Planning für Sprint 1    |
+| 27.04.2025  | Zwischenstand    |
 | 30.04.2025  | Weekly (Fortschrittsübersicht, Probleme, ...)                          |
 | 07.05.2025  | Weekly (Fortschrittsübersicht, Probleme, ...)                          |
 | 14.05.2025  | Vorbereitung Präsentation                                              |
