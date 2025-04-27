@@ -9,7 +9,7 @@ Termine sind generell am **Mittwoch** um **17 Uhr**:
 | 23.04.2025  | Vorbereitung Präsentation                                              |
 | 24.04.2025  | Vorstellung Projekt mit Kundin, danach Sprint Planning für Sprint 1    |
 | 27.04.2025  | Zwischenstand    |
-| 30.04.2025  | Weekly (Fortschrittsübersicht, Probleme, ...)                          |
+| 01.05.2025  | Weekly (Fortschrittsübersicht, Probleme, ...)                          |
 | 07.05.2025  | Weekly (Fortschrittsübersicht, Probleme, ...)                          |
 | 14.05.2025  | Vorbereitung Präsentation                                              |
 | 15.05.2025  | Sprint Review für Sprint 1 mit Kundin, danach Sprint Planning für Sprint 2 |
