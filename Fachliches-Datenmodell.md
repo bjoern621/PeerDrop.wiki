@@ -1,1 +1,1 @@
-![SE2P2 drawio](https://github.com/user-attachments/assets/35c5a891-7787-41f5-981e-bef273e39f47)
+![se2p drawio](https://github.com/user-attachments/assets/9e6585f6-7ab2-4809-91ff-ec1987c0ce50)
