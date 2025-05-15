@@ -8,5 +8,5 @@
 6. sidebar (registriren, vertical slice / prototyp, datenbank entries zeigen, nach registrieren ist eintrag mehr da, erneute registrierung mit selbem benutzername wird blockiert, ...) tim
 7. landing page (websocket) michi
 8. webrtc fremdtoken eingeben (webrtc) michi
-9. datei teilen tim ((sehr) kurz)
+9. datei teilen tim ((sehr) kurz) "als ausblick für den nächsten sprint"
 
