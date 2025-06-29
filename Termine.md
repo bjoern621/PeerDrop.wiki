@@ -23,5 +23,3 @@ Termine sind generell am **Mittwoch** um **17 Uhr**:
 | 02.07.2025  |18 Uhr| Vorbereitung Präsentation                                              |
 | 03.07.2025  |16 Uhr| Sprint Review für Sprint 3 mit Kundin                                  |
 
-
-[[Template für Protokoll|Protokoll-Template]]
