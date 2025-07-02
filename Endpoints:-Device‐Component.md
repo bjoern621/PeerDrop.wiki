@@ -94,4 +94,77 @@ Kein Body.
 
 ---
 
-TODO: Weiter dokumentieren der Löschen-Endpoints
+## 3. Aktuelles Gerät löschen
+
+### URI
+```
+DELETE /device
+```
+
+### Beschreibung
+Löscht das aufrufende Gerät aus der Liste von registrierten Geräten für den Account, auf welchem das Client-Gerät eingeloggt ist.
+Entfernt dafür automatisch die DeviceUUID aus dem Cookie des Client-Gerätes.
+
+### Request
+Kein Body.
+
+### Response
+- **Status 200 (OK)**:
+  ```json
+  {
+    "message" : "Device deleted successfully."
+  }
+  ```
+- **Status 400 (Bad Request)**:
+  ```json
+  {
+    "error" : "Invalid account ID in session."
+  }
+  ```
+- **Status 401 (Unauthorized)**:
+  Kein Body. Wenn das Client-Gerät in der Session nicht angemeldet ist, oder
+  - der Benutzeraccount nicht existiert, oder
+  - der Cookie des Clients ein falsches Format hat.
+
+---
+
+## 3. Anderes Gerät löschen
+
+### URI
+```
+DELETE /device
+```
+
+### Beschreibung
+Löscht ein bereits registriertes Gerät aus der Liste der registrierten Geräte des Accounts, auf welchem das Client-Gerät eingeloggt ist.
+
+### Request
+```json
+{
+  "uuid": "guid"
+}
+```
+Felder:
+- `uuid`: GUID des zu löschenden Gerätes
+### Response
+- **Status 200 (OK)**:
+  ```json
+  {
+    "message" : "Device deleted successfully."
+  }
+  ```
+- **Status 400 (Bad Request)**:
+  ```json
+  {
+    "error" : "Invalid account ID in session."
+  }
+  ```
+  ```json
+  {
+    "error" : "Device UUID is required."
+  }
+  ```
+- **Status 401 (Unauthorized)**:
+  Kein Body. Wenn das Client-Gerät in der Session nicht angemeldet ist, oder
+  - der Benutzeraccount nicht existiert, oder
+  - der Cookie des Clients ein falsches Format hat.
