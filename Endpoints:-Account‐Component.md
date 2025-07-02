@@ -133,7 +133,7 @@ Kein Body.
 
 ### URI
 ```
-POST /me
+GET /me
 ```
 
 ### Beschreibung
@@ -162,7 +162,7 @@ Kein Body.
 
 ### URI
 ```
-POST /me/status
+GET /me/status
 ```
 
 ### Beschreibung
