@@ -132,7 +132,7 @@ Kein Body.
 
 ### URI
 ```
-DELETE /device
+DELETE /devices
 ```
 
 ### Beschreibung
